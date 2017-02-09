@@ -1,1 +1,1 @@
-Text
+Sidebar text
